@@ -1,0 +1,24 @@
+# Backup files
+*~
+.gitfilter
+
+# IDE
+.vscode/
+
+# Configuration and secrets
+config.py
+
+# Telegram session
+data/*.session
+data/*.session-journal
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Logs
+logs/
